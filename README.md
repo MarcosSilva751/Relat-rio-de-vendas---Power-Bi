@@ -22,10 +22,5 @@ DAX, para criação de medidas de soma
 
 Arquivos do Projeto
 Arquivo do Power BI com o relatório completo
-README, com a documentação do projeto
+README, com a documentação do projeto.
 
-Aprendizados do Projeto
-Transformar coluna de texto em número decimal para utilizar a função soma
-Alterar o tipo de gráfico para colunas agrupadas para exibir valores reais
-Criar relatório com várias páginas no mesmo arquivo
-Publicar e compartilhar o relatório no Power BI Service.
